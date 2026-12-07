@@ -13,15 +13,15 @@ jobs:
       run:
         working-directory: labs/lab11
 
-steps:
-  - uses: actions/checkout@v4
+  steps:
+    - uses: actions/checkout@v4
 
-  - uses: actions/setup-python@v5
-    with:
-      python-version: "3.11"
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
 
-  - name: Install dependencies
-    run: pip install -r requirements.txt pytest
-    
-  - name: Run unit tests
-    run: pytest -v
+    - name: Install dependencies
+      run: pip install -r requirements.txt pytest
+
+    - name: Run unit tests
+      run: pytest -v
